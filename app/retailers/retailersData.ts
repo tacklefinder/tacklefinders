@@ -20,6 +20,11 @@ export const retailers: RetailerMeta[] = [
     name: "TackleDirect",
     description: "Deals and discounts from TackleDirect.",
   },
+  {
+    slug: "fishermans-source",
+    name: "Fishermen’s Source",
+    description: "Deals and discounts from Fishermen’s Source.",
+  },
 ];
 
 // Optional helper lookup map

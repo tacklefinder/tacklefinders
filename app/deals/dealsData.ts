@@ -108,7 +108,54 @@ export const deals: Deal[] = [
   descriptionLong:
     "Clearance / web special pricing on the St. Croix Premier® Spinning Rod — a versatile, American-made freshwater rod built on premium SCII graphite blanks with sensitive action and quality components. A great all-around spinning option for bass, walleye, trout and more.",
   youtubeUrl: "https://www.youtube.com/watch?v=cJAsuPaqfcs",
+},
+{
+  slug: "spiderwire-stealth-blue-camo-1500yd",
+  name: "Spiderwire Stealth Blue Camo Braided Line (1500 yd)",
+  retailer: "Fishermen’s Source",
+  retailerSlug: "fishermens-source",
+  original: 129.95,
+  sale: 49.99,
+  link: "https://fishermenssource.com/products/spiderwire-stealth-blue-camo-braided-line-1500-yards",
+  descriptionLong:
+    "Spiderwire Stealth Blue Camo Braided Line (1500 yd) blends uniquely colored blue, white, and black sections to reduce visibility in open water. Made from Dyneema® for strength, smooth casting, and sensitivity. A great deal at ~$49.99 compared with typical list prices around $129.95.",
+  youtubeUrl: "https://www.youtube.com/watch?v=g4UayZPOusg",
+},
+{
+  slug: "spiderwire-durabraid-3000yd-moss-green",
+  name: "Spiderwire DuraBraid 3000 Yds Moss Green",
+  retailer: "Fishermen’s Source",
+  retailerSlug: "fishermens-source",
+  original: 289.99,
+  sale: 119.00,
+  link: "https://fishermenssource.com/products/spiderwire-durabraid-3000-yards-moss-green",
+  descriptionLong:
+    "The Spiderwire DuraBraid Braided Line in Moss Green (3000 yards) is engineered for maximum abrasion resistance, strength, and smooth casting performance. Featuring a tough PE braid construction that excels in heavy cover — docks, rocks, timber, and vegetation — this large-capacity spool is a great deal at ~$119 vs typical retail around $289.99.",
+  youtubeUrl: "https://www.youtube.com/results?search_query=spiderwire+durabraid+review",
+},
+{
+  slug: "spiderwire-durabraid-3000yd-moss-green",
+  name: "Spiderwire DuraBraid 3000 Yds Moss Green",
+  retailer: "Fishermen’s Source",
+  retailerSlug: "fishermens-source",
+  original: 289.99,
+  sale: 119.00,
+  link: "https://fishermenssource.com/products/spiderwire-durabraid-3000-yards-moss-green",
+  descriptionLong:
+    "The Spiderwire DuraBraid Braided Line in Moss Green (3000 yards) is engineered for maximum abrasion resistance, strength, and smooth casting performance. Featuring a tough PE braid construction that excels in heavy cover — docks, rocks, timber, and vegetation — this large-capacity spool is a great deal at ~$119 vs typical retail around $289.99.",
+  youtubeUrl: "https://www.youtube.com/watch?v=g4UayZPOusg",
+},
+{
+  slug: "penn-fth200lplh-fathom-lh-baitcast-reel",
+  name: "PENN FTH200LPLH Fathom LH Low Profile Baitcast Reel",
+  retailer: "Fishermen’s Source",
+  retailerSlug: "fishermens-source",
+  original: 299.95,
+  sale: 199.99,
+  link: "https://fishermenssource.com/products/penn-fth200lplh-fathom-lh-low-profile-baitcast-reel",
+  descriptionLong:
+    "The PENN Fathom LH Low Profile Baitcast Reel (FTH200LPLH) is built for saltwater performance with a full metal body, brass main gear, and corrosion-resistant design. Featuring a durable 7+1 bearing system, HT-100 drag system, and robust gear ratios, this left-hand low profile reel delivers smooth drag and casting reliability. A strong value at ~$199.99 versus typical ~$299.95 market prices.",
+  youtubeUrl: "https://www.youtube.com/watch?v=EyXWW7umaEo",
 }
-
   
 ];
